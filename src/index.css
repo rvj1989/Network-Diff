@@ -1,0 +1,29 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+@layer utilities {
+  .custom-scrollbar::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  .custom-scrollbar::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    @apply bg-slate-200 rounded-full hover:bg-slate-300;
+  }
+
+  .pdf-content p, 
+  .pdf-content li, 
+  .pdf-content h1, 
+  .pdf-content h2, 
+  .pdf-content h3, 
+  .pdf-content h4,
+  .pdf-content pre,
+  .pdf-content code {
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+}
+
+

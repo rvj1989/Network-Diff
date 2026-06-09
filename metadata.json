@@ -1,0 +1,6 @@
+{
+  "name": "Network Config Diff Reviewer",
+  "description": "Enterprise-grade network configuration diff analyzer that leverages AI to generate automated, risk-assessed approval packs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
